@@ -1,0 +1,50 @@
+/* Font dan latar seluruh halaman */
+body { font-family: Arial, sans-serif; font-size: 13px; background: #fff; margin: 0; color: #222; }
+/* Pembungkus: lebar penuh (kiri-kanan layar), putih */
+.wadah { width: 100%; box-sizing: border-box; margin: 0; background: #fff; padding: 15px 20px; }
+/* Kop sekolah rata tengah dengan garis ganda di bawah */
+.kop { text-align: center; border-bottom: 4px double #000; padding-bottom: 8px; }
+/* Judul aplikasi */
+.kop h1 { font-size: 17px; margin: 4px 0 0; }
+/* Nama sekolah */
+.kop h2 { font-size: 15px; margin: 2px 0; }
+/* Alamat sekolah */
+.kop p { font-size: 11px; margin: 2px 0; }
+/* Judul bagian (Daftar Nilai, Statistik, dll) */
+h3 { font-size: 15px; margin: 22px 0 8px; }
+
+/* Form input: lebar tetap dan di tengah */
+.form { width: 260px; margin: 18px auto; }
+/* Label form */
+.form label { display: block; font-size: 11px; margin-top: 8px; }
+/* Kotak input */
+.form input { width: 100%; box-sizing: border-box; padding: 6px; border: 1px solid #aaa; border-radius: 3px; }
+/* Tombol hijau */
+.form button { margin-top: 12px; background: #4caf50; color: #fff; border: 0; padding: 8px 14px; border-radius: 3px; cursor: pointer; }
+/* Tombol berubah warna saat disorot */
+.form button:hover { background: #388e3c; }
+
+/* Semua tabel: lebar penuh, garis menyatu */
+table { width: 100%; border-collapse: collapse; margin-bottom: 10px; }
+/* Sel tabel: garis tipis dan jarak dalam */
+th, td { border: 1px solid #d5d9dd; padding: 8px 10px; text-align: left; }
+/* Teks rata tengah untuk kolom angka */
+.tengah { text-align: center; }
+/* Judul kolom tabel data: latar gelap, teks putih */
+table.data th { background: #37474f; color: #fff; }
+/* Baris genap berwarna abu-abu muda (selang-seling) */
+table.data tr:nth-child(even) td { background: #f5f7f8; }
+/* Baris disorot saat kursor di atasnya */
+table.data tr:hover td { background: #e8f0fe; }
+
+/* Tabel statistik: lebih sempit */
+table.statistik { width: 100%; }
+/* Kolom label statistik: abu-abu dan tebal */
+table.statistik th { background: #e3e6e8; width: 45%; }
+
+/* Warna hijau untuk Lulus */
+.hijau { color: #2e7d32; font-weight: bold; }
+/* Warna merah untuk Tidak Lulus */
+.merah { color: #c62828; font-weight: bold; }
+/* Link berwarna biru */
+a { color: #1a0dab; }
